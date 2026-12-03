@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #160912;
+  color: #f9f3ee;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.hero {
+  background: linear-gradient(135deg, #4a0e24, #1e0b18 65%, #3a1929);
+  border-bottom: 3px solid #d4a038;
+  padding: 56px 0;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  background-color: rgba(212, 160, 56, 0.18);
+  color: #f3c969;
+  border: 1px solid #d4a038;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  color: #fff6e5;
+  margin-bottom: 6px;
+}
+
+.sindhi-title {
+  font-size: 1.8rem;
+  color: #f3c969;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  max-width: 650px;
+  margin: 0 auto 24px;
+  color: #e6d6c8;
+}
+
+.banner-box {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto 28px;
+  overflow: hidden;
+  border-top: 2px solid #d4a038;
+  border-bottom: 2px solid #d4a038;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+.event-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.event-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px 28px;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+  color: #ffdf9e;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #d4a038;
+  color: #1b0c14;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #f0be53;
+  transform: translateY(-2px);
+}
+
+main {
+  padding: 48px 0 64px;
+}
+
+.card {
+  background-color: #24101d;
+  border: 1px solid rgba(212, 160, 56, 0.35);
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.card h2,
+.card h3 {
+  color: #f3c969;
+  margin-bottom: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.grid .card {
+  margin-bottom: 0;
+}
+
+.footer {
+  background-color: #10060d;
+  border-top: 1px solid rgba(212, 160, 56, 0.25);
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+  color: #cbb8a9;
+}
